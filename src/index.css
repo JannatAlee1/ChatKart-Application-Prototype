@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chatkart-purple: #6C4CE5;
+  --color-soft-lavender: #F1EDFF;
+  --color-whatsapp-green: #25B86A;
+  --color-off-white: #F8F9FC;
+  --color-dark-navy: #20243A;
+  --color-bakery-cream: #FFF8F0;
+  --color-bakery-beige: #F5E6D3;
+  --color-bakery-blush: #FDE8EC;
+  --color-bakery-cocoa: #5C3D2E;
+  --color-warning: #AD5F05;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #92400E;
+  --color-light-primary: #532ECC;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #6C4CE5;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #5E5D6B;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #F1EDFF;
+  --color-light-on-secondary-container: #320099;
+  --color-light-tertiary: #005E31;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #D1FAE5;
+  --color-light-on-tertiary-container: #065F46;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F8F9FC;
+  --color-light-on-background: #20243A;
+  --color-light-surface: #F8F9FC;
+  --color-light-surface-dim: #D9DADD;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F3F6;
+  --color-light-surface-container: #EDEEF1;
+  --color-light-surface-container-high: #E7E8EB;
+  --color-light-surface-container-highest: #E1E2E5;
+  --color-light-on-surface: #20243A;
+  --color-light-surface-variant: #E6DFF4;
+  --color-light-on-surface-variant: #484555;
+  --color-light-outline: #797586;
+  --color-light-outline-variant: #E2E4EC;
+  --color-light-inverse-surface: #20243A;
+  --color-light-inverse-on-surface: #F8F9FC;
+  --color-light-inverse-primary: #CABEFF;
+
+  --font-display: "Wix Madefor Display", sans-serif;
+  --font-headline: "Wix Madefor Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 24px;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 32px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: -0.15px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 15px;
+  --text-body-lg--line-height: 22px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.1px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 18px;
+  --text-mono-md--font-weight: 500;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

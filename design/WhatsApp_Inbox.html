@@ -1,0 +1,540 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Inbox — ChatKart | The Buttercream Bakery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="313fd7044b2be453===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'chatkart-purple': '#6C4CE5',
+        'soft-lavender': '#F1EDFF',
+        'whatsapp-green': '#25B86A',
+        'off-white': '#F8F9FC',
+        'dark-navy': '#20243A',
+        'bakery-cream': '#FFF8F0',
+        'bakery-beige': '#F5E6D3',
+        'bakery-blush': '#FDE8EC',
+        'bakery-cocoa': '#5C3D2E',
+        'warning': '#AD5F05',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#92400E',
+        'light-primary': '#532ECC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6C4CE5',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5E5D6B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F1EDFF',
+        'light-on-secondary-container': '#320099',
+        'light-tertiary': '#005E31',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D1FAE5',
+        'light-on-tertiary-container': '#065F46',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FC',
+        'light-on-background': '#20243A',
+        'light-surface': '#F8F9FC',
+        'light-surface-dim': '#D9DADD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3F6',
+        'light-surface-container': '#EDEEF1',
+        'light-surface-container-high': '#E7E8EB',
+        'light-surface-container-highest': '#E1E2E5',
+        'light-on-surface': '#20243A',
+        'light-surface-variant': '#E6DFF4',
+        'light-on-surface-variant': '#484555',
+        'light-outline': '#797586',
+        'light-outline-variant': '#E2E4EC',
+        'light-inverse-surface': '#20243A',
+        'light-inverse-on-surface': '#F8F9FC',
+        'light-inverse-primary': '#CABEFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex bg-light-surface">
+    <!-- Fixed Left Sidebar -->
+    <aside class="w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between min-h-screen sticky top-0">
+      <div>
+        <div class="h-16 px-5 flex items-center gap-3 border-b border-light-outline-variant">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJvyVqqrbxKwVWm5LvH32VJp6G100DW0aiIn-5X6KExTyOmJTEs8I6nFJsbqHRm1EgSJjo_3-l1ffs4dXrCEVvoVY1nnoWfUfusLoJqyGl_0DHY93xGg37-Q08hFE_dfy9YKsVpJfZ_9nfGRFyhUeZHof8UslW6BiYHEKvlJAdyTAkAT9G7SMG1QV0FzIuH2rQzuivfBp_5XMYWNUpAg-KSeTf2veP3M7LTMdE4zMvE-waQWY5NVymlOLR" alt="ChatKart Logo" class="w-9 h-9 rounded object-contain bg-light-surface-container-lowest border border-light-outline-variant p-0.5" data-stitch-original-src="b2072e4b81d0914e===../../uploads/whatsapp-image-2026-12-03-at-4-49-00-pm-7bbb97.jpg">
+          <div>
+            <div class="font-headline text-title-md text-light-on-surface leading-tight">ChatKart</div>
+            <div class="font-body text-body-sm text-light-on-surface-variant">Your Business, Organized</div>
+          </div>
+        </div>
+        <nav class="p-3 flex flex-col gap-1" aria-label="Main Navigation">
+          <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="../orders/Orders.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+              <span>Orders</span>
+            </span>
+            <span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-md tabular-nums">12</span>
+          </a>
+          <a href="../whatsapp-inbox/WhatsAppInbox.html" aria-current="page" class="flex items-center justify-between px-3 py-2.5 rounded bg-light-secondary-container text-light-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">chat</span>
+              <span>WhatsApp Inbox</span>
+            </span>
+            <span class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-md tabular-nums">3</span>
+          </a>
+          <a href="../products-menu/ProductsMenu.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">cake</span>
+            <span>Products &amp; Menu</span>
+          </a>
+          <a href="../customers/Customers.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+            <span>Customers</span>
+          </a>
+          <a href="../auto-replies/AutoReplies.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_toy</span>
+            <span>Auto Replies</span>
+          </a>
+          <a href="../marketing-offers/MarketingOffers.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+            <span>Marketing &amp; Offers</span>
+          </a>
+          <a href="../sales-reports/SalesReports.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+            <span>Sales Reports</span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+      <div class="p-3 border-t border-light-outline-variant flex flex-col gap-2">
+        <a href="../settings/Settings.html#help-support" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">help</span>
+          <span>Help &amp; Support</span>
+        </a>
+        <div class="p-3 rounded-md bg-bakery-cream border border-bakery-beige flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxqhHUNWfoTMM9PL15LKfnPJs9wMuGn9GWwgX01XcTPuUh4_4FZx5o4p1yqhIXfMRtiegHSobdEVQuw76tB7KpUo1IwxVdEWneR-fghTEby3F2YFddqZMKiI_hzfkxPjQe3kb2uV4kmZPn5Wb_rapHkoPVXiu_gYz4iCjYc4dz40FpIGZl75MZzQunXaJInqDbtRMW5RFuOJ65zDkXgRSxQGhKZSkFNFp9SZMXgcgDzvwe_lBKXA" alt="Sarah" class="w-10 h-10 rounded-full object-cover border border-bakery-beige shrink-0" data-stitch-original-src="658b194d94eda8fc===../../images/avatar_sarah.jpg">
+          <div class="min-w-0">
+            <div class="font-label text-label-md text-light-on-surface truncate">The Buttercream Bakery</div>
+            <div class="mt-0.5 inline-flex items-center px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Free Plan</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Navigation Bar -->
+      <header class="h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-6 flex items-center justify-between gap-4 sticky top-0 z-20">
+        <div class="relative w-full max-w-md">
+          <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search orders, customers, or bakery items..." class="w-full pl-10 pr-4 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus:border-light-primary">
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">
+            <span class="w-2 h-2 rounded-full bg-whatsapp-green" aria-hidden="true"></span>
+            <span>WhatsApp Connected</span>
+          </span>
+          <div class="relative">
+            <button id="notifBtn" type="button" aria-label="Notifications" class="relative w-9 h-9 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low flex items-center justify-center cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+              <span class="w-2 h-2 rounded-full bg-light-primary absolute top-1.5 right-1.5" aria-hidden="true"></span>
+            </button>
+            <div id="notifDropdown" class="hidden absolute right-0 mt-2 w-80 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-lg p-3 z-30">
+              <div class="flex items-center justify-between pb-2 mb-2 border-b border-light-outline-variant">
+                <span class="font-title text-title-md text-light-on-surface">Notifications</span>
+                <span class="font-label text-label-md text-light-primary">3 New</span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <a href="../whatsapp-inbox/WhatsAppInbox.html" class="p-2 rounded hover:bg-light-surface-container-low flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-light-on-surface">New WhatsApp inquiry from Ayesha Khan</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">&#34;2 pound chocolate cake chahiye...&#34; • 2m ago</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2.5 pl-2 border-l border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxqhHUNWfoTMM9PL15LKfnPJs9wMuGn9GWwgX01XcTPuUh4_4FZx5o4p1yqhIXfMRtiegHSobdEVQuw76tB7KpUo1IwxVdEWneR-fghTEby3F2YFddqZMKiI_hzfkxPjQe3kb2uV4kmZPn5Wb_rapHkoPVXiu_gYz4iCjYc4dz40FpIGZl75MZzQunXaJInqDbtRMW5RFuOJ65zDkXgRSxQGhKZSkFNFp9SZMXgcgDzvwe_lBKXA" alt="Sarah avatar" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="658b194d94eda8fc===../../images/avatar_sarah.jpg">
+            <div class="hidden sm:block">
+              <div class="font-label text-label-md text-light-on-surface leading-tight">Sarah</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant leading-tight">Owner</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Three-Column WhatsApp Inbox -->
+      <main class="flex-1 p-gutter-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md min-h-[760px]">
+          <!-- Left Column: Conversations List -->
+          <section class="lg:col-span-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col overflow-hidden">
+            <div class="p-3 border-b border-light-outline-variant flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <h1 class="font-headline text-title-md text-light-on-surface whitespace-nowrap">WhatsApp Chats</h1>
+                <span class="px-2 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md whitespace-nowrap">3 Unread</span>
+              </div>
+              <div class="relative">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-2.5 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+                <input type="search" placeholder="Search conversations..." class="w-full pl-9 pr-3 py-1.5 rounded bg-light-surface-container-low border border-light-outline-variant text-body-sm text-light-on-surface">
+              </div>
+            </div>
+
+            <div class="flex-1 divide-y divide-light-outline-variant">
+              <button type="button" data-chat="ayesha" class="chat-item w-full p-3 text-left bg-light-secondary-container/50 hover:bg-light-secondary-container/40 flex items-start gap-3 cursor-pointer">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAERoLBK6UalYc5JuwQ7Gs0OPbNrw8CpX38yifAH6y3YnBU3C1vGrcbBS3AtsFWqx2ZBh0B3SscLtwI73CqJsz_CAqaa78q2NRHArpsoOnVcTR_XdifA7hnvosr6W0L9phcU7NiMOegEIHMv3voxtIbnTegA8BtMVE3OlKYzDW7_iQAZHl2M-wX-z2uQ0GpvA6H386MCHFvjjfOeY6-9tJfBW07DlPNsIbRadMrL6W_P3Ede4NBYFCq" alt="Ayesha Khan" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="95afb778387019cb===../../images/avatar_ayesha.jpg">
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="font-label text-label-lg text-light-on-surface truncate">Ayesha Khan</span>
+                    <span class="font-body text-body-sm text-light-tertiary shrink-0">11:42 AM</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-2 mt-0.5">
+                    <span class="font-body text-body-sm text-light-on-surface-variant truncate">Kal evening tak chahiye, name bhi...</span>
+                    <span class="w-5 h-5 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-md flex items-center justify-center shrink-0">2</span>
+                  </div>
+                </div>
+              </button>
+
+              <button type="button" data-chat="fatima" class="chat-item w-full p-3 text-left hover:bg-light-surface-container-low flex items-start gap-3 cursor-pointer">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4oTfzyKRk_b1U96CC5Fnw3jivyKY7jVXS0Zh62fsTzLJ2v12GYvs4gPCWRL2-mxIzs97dv5M-CM6MWrs3MJaRF9Z-XIUy32777Zvf2j0dJ5rBIuWsZGJMa1eGvLeJQHJGGP3RuUKlok6PzCUwJRIi9kvOcD8R3wNVboLkz_Az3uybJC9c_wPD9jBR3aLhcxFpoxR4soRr_LiSk4QWXnX1o_rWeFwg5XxOXurwK26LPEHJB4J36VCG" alt="Fatima Ali" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="a92096546536f4fd===../../images/avatar_fatima.jpg">
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="font-label text-label-lg text-light-on-surface truncate">Fatima Ali</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant shrink-0">10:15 AM</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-2 mt-0.5">
+                    <span class="font-body text-body-sm text-light-on-surface-variant truncate">Easypaisa screenshot bhej diya hai!</span>
+                    <span class="w-5 h-5 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-md flex items-center justify-center shrink-0">1</span>
+                  </div>
+                </div>
+              </button>
+
+              <button type="button" data-chat="hira" class="chat-item w-full p-3 text-left hover:bg-light-surface-container-low flex items-start gap-3 cursor-pointer">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBS_yn0GnVCBAlGA2m9GO95S7yLsdHV727jPVoV_khU0dZCzu5bUx6xPN6MRQ3sSNodAUJDbRmyektpJCOijq8iN_svud14PTc6CIG3WfQeGmwd3pWoaHbiZe90mMGEJizNEpXa0duN1Z63p5tW9aXv3hz85s0rUZqgOyeJMSEQ2p2yqVdjXYdxT0NHWwD99ceXvUPfT_ugsPB1Bz6AMvsNUXbHeachAAPJ4ZD_eFXmrnogxppk" alt="Hira Ahmed" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="2b5ef538b27f3683===../../images/avatar_hira.jpg">
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="font-label text-label-lg text-light-on-surface truncate">Hira Ahmed</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant shrink-0">Yesterday</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-2 mt-0.5">
+                    <span class="font-body text-body-sm text-light-on-surface-variant truncate">Red velvet cupcakes 4 PM pickup</span>
+                  </div>
+                </div>
+              </button>
+            </div>
+          </section>
+
+          <!-- Middle Column: Conversation Thread + Intelligent Order Extraction -->
+          <section class="lg:col-span-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col overflow-hidden">
+            <!-- Chat Header -->
+            <div class="px-4 py-3 border-b border-light-outline-variant flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <img id="chatAvatar" src="https://lh3.googleusercontent.com/aida/ALJJyrAERoLBK6UalYc5JuwQ7Gs0OPbNrw8CpX38yifAH6y3YnBU3C1vGrcbBS3AtsFWqx2ZBh0B3SscLtwI73CqJsz_CAqaa78q2NRHArpsoOnVcTR_XdifA7hnvosr6W0L9phcU7NiMOegEIHMv3voxtIbnTegA8BtMVE3OlKYzDW7_iQAZHl2M-wX-z2uQ0GpvA6H386MCHFvjjfOeY6-9tJfBW07DlPNsIbRadMrL6W_P3Ede4NBYFCq" alt="Ayesha Khan" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="95afb778387019cb===../../images/avatar_ayesha.jpg">
+                <div>
+                  <div id="chatName" class="font-title text-title-md text-light-on-surface">Ayesha Khan</div>
+                  <div id="chatPhone" class="font-mono text-mono-md text-light-tertiary">+92 300 4512890 • Online</div>
+                </div>
+              </div>
+              <button type="button" id="topConvertBtn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-primary text-light-on-primary hover:bg-chatkart-purple font-label text-label-md cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                <span>Convert to Order</span>
+              </button>
+            </div>
+
+            <!-- Messages Area -->
+            <div id="chatMessages" class="flex-1 p-4 bg-bakery-cream/60 flex flex-col gap-3 overflow-y-auto">
+              <div class="self-start max-w-md rounded-md rounded-tl-none bg-light-surface-container-lowest border border-light-outline-variant p-3 shadow-sm">
+                <p class="font-body text-body-md text-light-on-surface">Assalam o Alaikum! Birthday cake ki price kya hai?</p>
+                <span class="block text-right font-body text-body-sm text-light-on-surface-variant mt-1">11:38 AM</span>
+              </div>
+
+              <div class="self-end max-w-md rounded-md rounded-tr-none bg-light-secondary-container border border-light-surface-variant p-3 shadow-sm">
+                <div class="flex items-center gap-1.5 mb-1">
+                  <span class="material-symbols-outlined text-body-sm text-light-primary" aria-hidden="true">smart_toy</span>
+                  <span class="font-label text-label-md text-light-primary">Auto-Reply</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface">Walaikum Assalam! Welcome to The Buttercream Bakery. We offer chocolate, vanilla and red velvet cakes. What size would you like?</p>
+                <span class="block text-right font-body text-body-sm text-light-on-surface-variant mt-1">11:38 AM ✓✓</span>
+              </div>
+
+              <div class="self-start max-w-md rounded-md rounded-tl-none bg-light-surface-container-lowest border border-light-outline-variant p-3 shadow-sm">
+                <p class="font-body text-body-md text-light-on-surface">2 pound chocolate cake chahiye, birthday ke liye.</p>
+                <span class="block text-right font-body text-body-sm text-light-on-surface-variant mt-1">11:40 AM</span>
+              </div>
+
+              <div class="self-end max-w-md rounded-md rounded-tr-none bg-light-secondary-container border border-light-surface-variant p-3 shadow-sm">
+                <p class="font-body text-body-md text-light-on-surface">Sure! Please share your preferred delivery date and any customization details.</p>
+                <span class="block text-right font-body text-body-sm text-light-on-surface-variant mt-1">11:41 AM ✓✓</span>
+              </div>
+
+              <div class="self-start max-w-md rounded-md rounded-tl-none bg-light-surface-container-lowest border border-light-outline-variant p-3 shadow-sm">
+                <p class="font-body text-body-md text-light-on-surface">Kal evening tak chahiye, name bhi likhna hai cake par.</p>
+                <span class="block text-right font-body text-body-sm text-light-on-surface-variant mt-1">11:42 AM</span>
+              </div>
+            </div>
+
+            <!-- Intelligent Order Extraction Card -->
+            <div class="mx-4 my-3 p-3.5 rounded-md bg-light-secondary-container border border-light-primary/30 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center gap-1.5 text-light-primary font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                  <span>Intelligent Order Extraction</span>
+                </div>
+                <div class="flex flex-wrap gap-x-4 gap-y-1 font-body text-body-sm text-light-on-surface">
+                  <span><strong>Product:</strong> <span id="extProduct">Chocolate Birthday Cake</span></span>
+                  <span><strong>Size:</strong> <span id="extSize">2 Pounds</span></span>
+                  <span><strong>Qty:</strong> <span id="extQty">1</span></span>
+                  <span><strong>Delivery:</strong> <span id="extDelivery">Tomorrow Evening</span></span>
+                  <span><strong>Customization:</strong> <span id="extCustom">Birthday name</span></span>
+                </div>
+              </div>
+              <button type="button" id="createOrderFromChatBtn" class="px-4 py-2 rounded bg-light-tertiary text-light-on-tertiary hover:opacity-95 font-label text-label-md shadow-sm cursor-pointer shrink-0">
+                Create Order from Chat
+              </button>
+            </div>
+
+            <!-- Quick Reply Templates + Message Input -->
+            <div class="p-3 border-t border-light-outline-variant flex flex-col gap-2">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <button type="button" class="quick-reply px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface-variant hover:text-light-primary cursor-pointer">Send Bakery Menu</button>
+                <button type="button" class="quick-reply px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface-variant hover:text-light-primary cursor-pointer">Share JazzCash / Easypaisa</button>
+                <button type="button" class="quick-reply px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface-variant hover:text-light-primary cursor-pointer">Confirm 2 lb Price (Rs. 3,500)</button>
+              </div>
+              <form id="messageForm" class="flex items-center gap-2">
+                <button type="button" aria-label="Attach file" class="w-9 h-9 rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface flex items-center justify-center cursor-pointer">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">attach_file</span>
+                </button>
+                <input id="messageInput" type="text" placeholder="Type a WhatsApp reply..." class="flex-1 px-3.5 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus:border-light-primary">
+                <button type="submit" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-light-tertiary text-light-on-tertiary hover:opacity-95 font-label text-label-lg cursor-pointer">
+                  <span>Send</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                </button>
+              </form>
+            </div>
+          </section>
+
+          <!-- Right Column: Customer Details -->
+          <aside class="lg:col-span-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 shadow-sm flex flex-col gap-4">
+            <div class="flex items-center gap-3 pb-3 border-b border-light-outline-variant">
+              <img id="rightAvatar" src="https://lh3.googleusercontent.com/aida/ALJJyrAERoLBK6UalYc5JuwQ7Gs0OPbNrw8CpX38yifAH6y3YnBU3C1vGrcbBS3AtsFWqx2ZBh0B3SscLtwI73CqJsz_CAqaa78q2NRHArpsoOnVcTR_XdifA7hnvosr6W0L9phcU7NiMOegEIHMv3voxtIbnTegA8BtMVE3OlKYzDW7_iQAZHl2M-wX-z2uQ0GpvA6H386MCHFvjjfOeY6-9tJfBW07DlPNsIbRadMrL6W_P3Ede4NBYFCq" alt="Ayesha Khan" class="w-12 h-12 rounded-full object-cover" data-stitch-original-src="95afb778387019cb===../../images/avatar_ayesha.jpg">
+              <div>
+                <h2 id="rightName" class="font-title text-title-md text-light-on-surface">Ayesha Khan</h2>
+                <p id="rightPhone" class="font-mono text-mono-md text-light-on-surface-variant">+92 300 4512890</p>
+                <span class="mt-1 inline-block px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">VIP Customer</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="font-body text-body-sm text-light-on-surface-variant">Total Orders</div>
+                <div id="rightOrders" class="font-headline text-title-lg text-light-on-surface tabular-nums">8</div>
+              </div>
+              <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="font-body text-body-sm text-light-on-surface-variant">Total Spending</div>
+                <div id="rightSpending" class="font-headline text-title-lg text-light-primary tabular-nums">Rs. 21,400</div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <div class="font-label text-label-md text-light-on-surface-variant">Current Order Status</div>
+              <div class="p-2.5 rounded bg-warning-container text-on-warning-container font-label text-label-md flex items-center justify-between">
+                <span>Pending Confirmation</span>
+                <span class="font-mono text-mono-md">#BB1025</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <div class="font-label text-label-md text-light-on-surface-variant">Previous Purchases</div>
+              <div class="flex flex-col gap-2 text-body-sm">
+                <div class="p-2 rounded bg-bakery-cream border border-bakery-beige flex justify-between">
+                  <span>Chocolate Fudge Cake</span>
+                  <span class="font-label tabular-nums">Rs. 2,500</span>
+                </div>
+                <div class="p-2 rounded bg-light-surface-container-low border border-light-outline-variant flex justify-between">
+                  <span>Fudgy Brownies (6 pcs)</span>
+                  <span class="font-label tabular-nums">Rs. 1,200</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <div class="font-label text-label-md text-light-on-surface-variant">Customer Notes</div>
+              <p class="p-2.5 rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+                Prefers less sweet dark chocolate ganache. Always orders 1 day in advance for family birthdays.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Order Created Confirmation Modal -->
+  <div id="orderCreatedModal" class="hidden fixed inset-0 bg-dark-navy/40 flex items-center justify-center p-4 z-50">
+    <div class="w-full max-w-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-6 shadow-xl flex flex-col gap-4">
+      <div class="flex items-center gap-3">
+        <span class="w-10 h-10 rounded-full bg-light-tertiary-container text-light-on-tertiary-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+        </span>
+        <div>
+          <h3 class="font-headline text-title-lg text-light-on-surface">Order #BB1025 Created!</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Captured directly from Ayesha Khan&#39;s WhatsApp chat.</p>
+        </div>
+      </div>
+      <div class="p-3 rounded bg-bakery-cream border border-bakery-beige font-body text-body-md text-light-on-surface flex flex-col gap-1">
+        <div><strong>Item:</strong> Chocolate Birthday Cake (2 Pounds)</div>
+        <div><strong>Delivery:</strong> Tomorrow Evening</div>
+        <div><strong>Estimated Total:</strong> Rs. 3,500</div>
+      </div>
+      <div class="flex items-center justify-end gap-2">
+        <button type="button" id="closeModalBtn" class="px-4 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md cursor-pointer">Stay in Inbox</button>
+        <a href="../orders/Orders.html" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">View in Orders</a>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="95afb778387019cb===../../images/avatar_ayesha.jpg|||a92096546536f4fd===../../images/avatar_fatima.jpg|||2b5ef538b27f3683===../../images/avatar_hira.jpg">
+    const chats = {
+      ayesha: {
+        name: 'Ayesha Khan', phone: '+92 300 4512890 • Online', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrAERoLBK6UalYc5JuwQ7Gs0OPbNrw8CpX38yifAH6y3YnBU3C1vGrcbBS3AtsFWqx2ZBh0B3SscLtwI73CqJsz_CAqaa78q2NRHArpsoOnVcTR_XdifA7hnvosr6W0L9phcU7NiMOegEIHMv3voxtIbnTegA8BtMVE3OlKYzDW7_iQAZHl2M-wX-z2uQ0GpvA6H386MCHFvjjfOeY6-9tJfBW07DlPNsIbRadMrL6W_P3Ede4NBYFCq', orders: '8', spending: 'Rs. 21,400',
+        ext: { product: 'Chocolate Birthday Cake', size: '2 Pounds', qty: '1', delivery: 'Tomorrow Evening', custom: 'Birthday name' }
+      },
+      fatima: {
+        name: 'Fatima Ali', phone: '+92 321 9845123 • Online', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrB4oTfzyKRk_b1U96CC5Fnw3jivyKY7jVXS0Zh62fsTzLJ2v12GYvs4gPCWRL2-mxIzs97dv5M-CM6MWrs3MJaRF9Z-XIUy32777Zvf2j0dJ5rBIuWsZGJMa1eGvLeJQHJGGP3RuUKlok6PzCUwJRIi9kvOcD8R3wNVboLkz_Az3uybJC9c_wPD9jBR3aLhcxFpoxR4soRr_LiSk4QWXnX1o_rWeFwg5XxOXurwK26LPEHJB4J36VCG', orders: '5', spending: 'Rs. 14,200',
+        ext: { product: 'Brownie Box (6 pcs)', size: 'Box of 6', qty: '2', delivery: 'Today 5:00 PM', custom: 'Extra walnuts' }
+      },
+      hira: {
+        name: 'Hira Ahmed', phone: '+92 333 6120498 • Last seen 10m ago', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBS_yn0GnVCBAlGA2m9GO95S7yLsdHV727jPVoV_khU0dZCzu5bUx6xPN6MRQ3sSNodAUJDbRmyektpJCOijq8iN_svud14PTc6CIG3WfQeGmwd3pWoaHbiZe90mMGEJizNEpXa0duN1Z63p5tW9aXv3hz85s0rUZqgOyeJMSEQ2p2yqVdjXYdxT0NHWwD99ceXvUPfT_ugsPB1Bz6AMvsNUXbHeachAAPJ4ZD_eFXmrnogxppk', orders: '4', spending: 'Rs. 9,600',
+        ext: { product: 'Red Velvet Cupcakes', size: '12 Cupcakes', qty: '1', delivery: 'Today 4:00 PM', custom: 'Self Pickup' }
+      }
+    };
+
+    document.querySelectorAll('.chat-item').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.chat-item').forEach(b => b.classList.remove('bg-light-secondary-container/50'));
+        btn.classList.add('bg-light-secondary-container/50');
+        const c = chats[btn.dataset.chat];
+        document.getElementById('chatName').textContent = c.name;
+        document.getElementById('chatPhone').textContent = c.phone;
+        document.getElementById('chatAvatar').src = c.avatar;
+        document.getElementById('rightName').textContent = c.name;
+        document.getElementById('rightPhone').textContent = c.phone.split(' • ')[0];
+        document.getElementById('rightAvatar').src = c.avatar;
+        document.getElementById('rightOrders').textContent = c.orders;
+        document.getElementById('rightSpending').textContent = c.spending;
+        document.getElementById('extProduct').textContent = c.ext.product;
+        document.getElementById('extSize').textContent = c.ext.size;
+        document.getElementById('extQty').textContent = c.ext.qty;
+        document.getElementById('extDelivery').textContent = c.ext.delivery;
+        document.getElementById('extCustom').textContent = c.ext.custom;
+      });
+    });
+
+    document.querySelectorAll('.quick-reply').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.getElementById('messageInput').value = btn.textContent === 'Send Bakery Menu'
+          ? 'Here is The Buttercream Bakery menu: Chocolate Fudge Cake (Rs. 2,500), Red Velvet Cake (Rs. 3,000), Brownies Box (Rs. 1,200).'
+          : btn.textContent === 'Share JazzCash / Easypaisa'
+          ? 'You can send advance payment via JazzCash / Easypaisa on 0300-4512890 (Sarah).'
+          : 'A 2 Pound Chocolate Birthday Cake is Rs. 3,500 including custom name piping!';
+      });
+    });
+
+    document.getElementById('messageForm')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('messageInput');
+      const text = input.value.trim();
+      if (!text) return;
+      const bubble = document.createElement('div');
+      bubble.className = 'self-end max-w-md rounded-md rounded-tr-none bg-light-secondary-container border border-light-surface-variant p-3 shadow-sm';
+      bubble.innerHTML = `<p class="font-body text-body-md text-light-on-surface"></p><span class="block text-right font-body text-body-sm text-light-on-surface-variant mt-1">Just now ✓✓</span>`;
+      bubble.querySelector('p').textContent = text;
+      const container = document.getElementById('chatMessages');
+      container.appendChild(bubble);
+      container.scrollTop = container.scrollHeight;
+      input.value = '';
+    });
+
+    const modal = document.getElementById('orderCreatedModal');
+    document.getElementById('createOrderFromChatBtn')?.addEventListener('click', () => modal.classList.remove('hidden'));
+    document.getElementById('topConvertBtn')?.addEventListener('click', () => modal.classList.remove('hidden'));
+    document.getElementById('closeModalBtn')?.addEventListener('click', () => modal.classList.add('hidden'));
+
+    const notifBtn = document.getElementById('notifBtn');
+    const notifDropdown = document.getElementById('notifDropdown');
+    notifBtn?.addEventListener('click', (e) => { e.stopPropagation(); notifDropdown.classList.toggle('hidden'); });
+    document.addEventListener('click', () => notifDropdown?.classList.add('hidden'));
+  </script>
+
+
+</body></html>

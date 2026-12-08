@@ -1,0 +1,528 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overview — ChatKart | The Buttercream Bakery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="313fd7044b2be453===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'chatkart-purple': '#6C4CE5',
+        'soft-lavender': '#F1EDFF',
+        'whatsapp-green': '#25B86A',
+        'off-white': '#F8F9FC',
+        'dark-navy': '#20243A',
+        'bakery-cream': '#FFF8F0',
+        'bakery-beige': '#F5E6D3',
+        'bakery-blush': '#FDE8EC',
+        'bakery-cocoa': '#5C3D2E',
+        'warning': '#AD5F05',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#92400E',
+        'light-primary': '#532ECC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6C4CE5',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5E5D6B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F1EDFF',
+        'light-on-secondary-container': '#320099',
+        'light-tertiary': '#005E31',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D1FAE5',
+        'light-on-tertiary-container': '#065F46',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FC',
+        'light-on-background': '#20243A',
+        'light-surface': '#F8F9FC',
+        'light-surface-dim': '#D9DADD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3F6',
+        'light-surface-container': '#EDEEF1',
+        'light-surface-container-high': '#E7E8EB',
+        'light-surface-container-highest': '#E1E2E5',
+        'light-on-surface': '#20243A',
+        'light-surface-variant': '#E6DFF4',
+        'light-on-surface-variant': '#484555',
+        'light-outline': '#797586',
+        'light-outline-variant': '#E2E4EC',
+        'light-inverse-surface': '#20243A',
+        'light-inverse-on-surface': '#F8F9FC',
+        'light-inverse-primary': '#CABEFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex bg-light-surface">
+    <!-- Fixed Left Sidebar -->
+    <aside class="w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between min-h-screen sticky top-0">
+      <div>
+        <!-- ChatKart Brand Header -->
+        <div class="h-16 px-5 flex items-center gap-3 border-b border-light-outline-variant">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJvyVqqrbxKwVWm5LvH32VJp6G100DW0aiIn-5X6KExTyOmJTEs8I6nFJsbqHRm1EgSJjo_3-l1ffs4dXrCEVvoVY1nnoWfUfusLoJqyGl_0DHY93xGg37-Q08hFE_dfy9YKsVpJfZ_9nfGRFyhUeZHof8UslW6BiYHEKvlJAdyTAkAT9G7SMG1QV0FzIuH2rQzuivfBp_5XMYWNUpAg-KSeTf2veP3M7LTMdE4zMvE-waQWY5NVymlOLR" alt="ChatKart Logo" class="w-9 h-9 rounded object-contain bg-light-surface-container-lowest border border-light-outline-variant p-0.5" data-stitch-original-src="b2072e4b81d0914e===../../uploads/whatsapp-image-2026-12-03-at-4-49-00-pm-7bbb97.jpg">
+          <div>
+            <div class="font-headline text-title-md text-light-on-surface leading-tight">ChatKart</div>
+            <div class="font-body text-body-sm text-light-on-surface-variant">Your Business, Organized</div>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="p-3 flex flex-col gap-1" aria-label="Main Navigation">
+          <a href="../overview/Overview.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-secondary-container text-light-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="../orders/Orders.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+              <span>Orders</span>
+            </span>
+            <span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-md tabular-nums">12</span>
+          </a>
+          <a href="../whatsapp-inbox/WhatsAppInbox.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span>WhatsApp Inbox</span>
+            </span>
+            <span class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-md tabular-nums">3</span>
+          </a>
+          <a href="../products-menu/ProductsMenu.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">cake</span>
+            <span>Products &amp; Menu</span>
+          </a>
+          <a href="../customers/Customers.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+            <span>Customers</span>
+          </a>
+          <a href="../auto-replies/AutoReplies.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_toy</span>
+            <span>Auto Replies</span>
+          </a>
+          <a href="../marketing-offers/MarketingOffers.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+            <span>Marketing &amp; Offers</span>
+          </a>
+          <a href="../sales-reports/SalesReports.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+            <span>Sales Reports</span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Bottom Sidebar: Help & Seller Profile -->
+      <div class="p-3 border-t border-light-outline-variant flex flex-col gap-2">
+        <a href="../settings/Settings.html#help-support" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">help</span>
+          <span>Help &amp; Support</span>
+        </a>
+        <div class="p-3 rounded-md bg-bakery-cream border border-bakery-beige flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxqhHUNWfoTMM9PL15LKfnPJs9wMuGn9GWwgX01XcTPuUh4_4FZx5o4p1yqhIXfMRtiegHSobdEVQuw76tB7KpUo1IwxVdEWneR-fghTEby3F2YFddqZMKiI_hzfkxPjQe3kb2uV4kmZPn5Wb_rapHkoPVXiu_gYz4iCjYc4dz40FpIGZl75MZzQunXaJInqDbtRMW5RFuOJ65zDkXgRSxQGhKZSkFNFp9SZMXgcgDzvwe_lBKXA" alt="Sarah" class="w-10 h-10 rounded-full object-cover border border-bakery-beige shrink-0" data-stitch-original-src="658b194d94eda8fc===../../images/avatar_sarah.jpg">
+          <div class="min-w-0">
+            <div class="font-label text-label-md text-light-on-surface truncate">The Buttercream Bakery</div>
+            <div class="mt-0.5 inline-flex items-center px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Free Plan</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Navigation Bar -->
+      <header class="h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-6 flex items-center justify-between gap-4 sticky top-0 z-20">
+        <div class="relative w-full max-w-md">
+          <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search orders, customers, or bakery items..." class="w-full pl-10 pr-4 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus:border-light-primary">
+        </div>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">
+            <span class="w-2 h-2 rounded-full bg-whatsapp-green" aria-hidden="true"></span>
+            <span>WhatsApp Connected</span>
+          </span>
+
+          <!-- Notification Bell + Dropdown -->
+          <div class="relative">
+            <button id="notifBtn" type="button" aria-label="Notifications" class="relative w-9 h-9 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low flex items-center justify-center cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+              <span class="w-2 h-2 rounded-full bg-light-primary absolute top-1.5 right-1.5" aria-hidden="true"></span>
+            </button>
+            <div id="notifDropdown" class="hidden absolute right-0 mt-2 w-80 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-lg p-3 z-30">
+              <div class="flex items-center justify-between pb-2 mb-2 border-b border-light-outline-variant">
+                <span class="font-title text-title-md text-light-on-surface">Notifications</span>
+                <span class="font-label text-label-md text-light-primary">3 New</span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <a href="../whatsapp-inbox/WhatsAppInbox.html" class="p-2 rounded hover:bg-light-surface-container-low flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-light-on-surface">New WhatsApp inquiry from Ayesha Khan</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">&#34;2 pound chocolate cake chahiye...&#34; • 2m ago</span>
+                </a>
+                <a href="../orders/Orders.html" class="p-2 rounded hover:bg-light-surface-container-low flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-light-on-surface">Order #BB1024 payment via JazzCash</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Rs. 3,500 received • 18m ago</span>
+                </a>
+                <a href="../orders/Orders.html" class="p-2 rounded hover:bg-light-surface-container-low flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-light-on-surface">Order #BB1022 ready for pickup</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Hira Ahmed • Red Velvet Cupcakes</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2.5 pl-2 border-l border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxqhHUNWfoTMM9PL15LKfnPJs9wMuGn9GWwgX01XcTPuUh4_4FZx5o4p1yqhIXfMRtiegHSobdEVQuw76tB7KpUo1IwxVdEWneR-fghTEby3F2YFddqZMKiI_hzfkxPjQe3kb2uV4kmZPn5Wb_rapHkoPVXiu_gYz4iCjYc4dz40FpIGZl75MZzQunXaJInqDbtRMW5RFuOJ65zDkXgRSxQGhKZSkFNFp9SZMXgcgDzvwe_lBKXA" alt="Sarah avatar" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="658b194d94eda8fc===../../images/avatar_sarah.jpg">
+            <div class="hidden sm:block">
+              <div class="font-label text-label-md text-light-on-surface leading-tight">Sarah</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant leading-tight">Owner</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Scrollable Main Content -->
+      <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Welcome Banner (Bakery Identity + Quick Actions) -->
+        <section class="rounded-md bg-bakery-cream border border-bakery-beige p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-bakery-blush text-bakery-cocoa font-label text-label-md">Home Bakery</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">
+                <span class="w-1.5 h-1.5 rounded-full bg-whatsapp-green" aria-hidden="true"></span>
+                <span>WhatsApp Connected</span>
+              </span>
+            </div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface mt-1">Good morning, Sarah!</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Here&#39;s what&#39;s happening at The Buttercream Bakery today.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <a href="../orders/Orders.html" class="inline-flex items-center gap-gutter-sm px-4 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-chatkart-purple font-label text-label-lg shadow-sm transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span>Add New Order</span>
+            </a>
+            <a href="../products-menu/ProductsMenu.html" class="inline-flex items-center gap-gutter-sm px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-secondary-container hover:text-light-on-secondary-container font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">cake</span>
+              <span>Add Product</span>
+            </a>
+            <a href="../marketing-offers/MarketingOffers.html" class="inline-flex items-center gap-gutter-sm px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-secondary-container hover:text-light-on-secondary-container font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+              <span>Create Offer</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Statistics Cards -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm h-full">
+            <header class="flex items-center justify-between gap-2">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Total Orders</span>
+              <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+              </span>
+            </header>
+            <div data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">128</div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-tertiary">+14% this month</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm h-full">
+            <header class="flex items-center justify-between gap-2">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pending Orders</span>
+              <span class="w-9 h-9 rounded-full bg-warning-container text-on-warning-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+              </span>
+            </header>
+            <div data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">12</div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-warning-container">4 due for evening delivery</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm h-full">
+            <header class="flex items-center justify-between gap-2">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Total Revenue</span>
+              <span class="w-9 h-9 rounded-full bg-light-tertiary-container text-light-on-tertiary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">payments</span>
+              </span>
+            </header>
+            <div data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">Rs. 85,450</div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-tertiary">+18.4% vs last week</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm h-full">
+            <header class="flex items-center justify-between gap-2">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Total Customers</span>
+              <span class="w-9 h-9 rounded-full bg-bakery-blush text-bakery-cocoa flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+              </span>
+            </header>
+            <div data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">96</div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">54 repeat bakery buyers</p>
+          </article>
+        </section>
+
+        <!-- Weekly Sales Chart + Top Selling Products -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Weekly Sales Overview Line Chart -->
+          <div class="lg:col-span-8 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 class="font-headline text-title-lg text-light-on-surface">Weekly Sales Overview</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Revenue across custom cakes, brownies, and dessert boxes</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md tabular-nums">This Week: Rs. 24,800</span>
+            </div>
+
+            <div class="w-full pt-2">
+              <svg viewBox="0 0 640 210" class="w-full h-52" role="img" aria-label="Weekly sales line chart showing growth from Monday to Sunday">
+                <defs>
+                  <linearGradient id="salesFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#6C4CE5" stop-opacity="0.22"></stop>
+                    <stop offset="100%" stop-color="#6C4CE5" stop-opacity="0.0"></stop>
+                  </linearGradient>
+                </defs>
+                <line x1="40" y1="30" x2="620" y2="30" stroke="#E2E4EC" stroke-dasharray="4 4"></line>
+                <line x1="40" y1="75" x2="620" y2="75" stroke="#E2E4EC" stroke-dasharray="4 4"></line>
+                <line x1="40" y1="120" x2="620" y2="120" stroke="#E2E4EC" stroke-dasharray="4 4"></line>
+                <line x1="40" y1="165" x2="620" y2="165" stroke="#E2E4EC"></line>
+
+                <text x="8" y="34" fill="#484555" font-size="11" font-family="Spline Sans Mono">8k</text>
+                <text x="8" y="79" fill="#484555" font-size="11" font-family="Spline Sans Mono">6k</text>
+                <text x="8" y="124" fill="#484555" font-size="11" font-family="Spline Sans Mono">4k</text>
+                <text x="8" y="169" fill="#484555" font-size="11" font-family="Spline Sans Mono">0</text>
+
+                <path d="M60 132 L150 112 L240 120 L330 85 L420 72 L510 48 L600 38 L600 165 L60 165 Z" fill="url(#salesFill)"></path>
+                <path d="M60 132 L150 112 L240 120 L330 85 L420 72 L510 48 L600 38" fill="none" stroke="#6C4CE5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+
+                <circle cx="60" cy="132" r="4.5" fill="#FFFFFF" stroke="#6C4CE5" stroke-width="2.5"></circle>
+                <circle cx="150" cy="112" r="4.5" fill="#FFFFFF" stroke="#6C4CE5" stroke-width="2.5"></circle>
+                <circle cx="240" cy="120" r="4.5" fill="#FFFFFF" stroke="#6C4CE5" stroke-width="2.5"></circle>
+                <circle cx="330" cy="85" r="4.5" fill="#FFFFFF" stroke="#6C4CE5" stroke-width="2.5"></circle>
+                <circle cx="420" cy="72" r="4.5" fill="#FFFFFF" stroke="#6C4CE5" stroke-width="2.5"></circle>
+                <circle cx="510" cy="48" r="4.5" fill="#FFFFFF" stroke="#6C4CE5" stroke-width="2.5"></circle>
+                <circle cx="600" cy="38" r="5.5" fill="#25B86A" stroke="#FFFFFF" stroke-width="2"></circle>
+
+                <text x="50" y="190" fill="#484555" font-size="12" font-family="Instrument Sans">Mon</text>
+                <text x="140" y="190" fill="#484555" font-size="12" font-family="Instrument Sans">Tue</text>
+                <text x="230" y="190" fill="#484555" font-size="12" font-family="Instrument Sans">Wed</text>
+                <text x="320" y="190" fill="#484555" font-size="12" font-family="Instrument Sans">Thu</text>
+                <text x="412" y="190" fill="#484555" font-size="12" font-family="Instrument Sans">Fri</text>
+                <text x="500" y="190" fill="#484555" font-size="12" font-family="Instrument Sans">Sat</text>
+                <text x="588" y="190" fill="#20243A" font-size="12" font-weight="600" font-family="Instrument Sans">Sun</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Top-Selling Bakery Products -->
+          <div class="lg:col-span-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-light-on-surface">Top-Selling Products</h2>
+              <a href="../products-menu/ProductsMenu.html" class="font-label text-label-md text-light-primary hover:underline">View Menu</a>
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-3 p-2.5 rounded bg-bakery-cream border border-bakery-beige">
+                <div class="flex items-center gap-3 min-w-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDm-OBzlh7ba9FJNc_wHzVxxPzanhFcvCb3u53Ny9qSRd3aRmqOR3NImjgz53VG5V_5GhFbU0PsdSUJe5lEu73haZiS1w1pc2QHUPCq2Kz6bKCiu5VhwaAcc_H2sD1XY-_3vRY69J1qneTDyj4tlarMZGMrlPfq6S5pZKgq81iOM4A_K_i1gx7wVxBUbyIAJJ6yUOTXQ7qC9adNW3jEs204YSWRpWBlzB8ML7rdOoKnkFmJkSYUQCTDg_frvx9g-yCup5C_fFw" alt="Chocolate Fudge Cake" class="w-12 h-12 rounded object-cover shrink-0" data-stitch-original-src="10b841d6b07c32b7===../../images/bakery_chocolate_fudge_cake.jpg">
+                  <div class="min-w-0">
+                    <div class="font-label text-label-lg text-light-on-surface truncate">Chocolate Fudge Cake</div>
+                    <div class="font-body text-body-sm text-light-on-surface-variant">34 orders</div>
+                  </div>
+                </div>
+                <span class="font-label text-label-md text-light-primary tabular-nums shrink-0">Rs. 2,500</span>
+              </div>
+
+              <div class="flex items-center justify-between gap-3 p-2.5 rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="flex items-center gap-3 min-w-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC9R6tuOqk90iTUgT3Hnj1T730pKub45SmQ4gLnP3_BvM1ChXgGQqxf4u_w8rRi72FmttwultnL5QwHx8-sn19mRc-n8KGMEwnhxY_kdkB-aQO7tBv_ImGC9atX5I5LI8WX-K6bVmpD4EqhS2EdWMsFSbmr6Hag_rMKlI4QTNejix2Fib1IE24r3oiPg-gvppuo0A4N5G14Zbnrr6Qd2ceX4_x68hZGtwtQT4QjfIXKzmI9Dkxvk-3MiVPC7qv9H6U" alt="Fudgy Brownies" class="w-12 h-12 rounded object-cover shrink-0" data-stitch-original-src="b09bcbccf31deceb===../../images/bakery_fudgy_brownies.jpg">
+                  <div class="min-w-0">
+                    <div class="font-label text-label-lg text-light-on-surface truncate">Fudgy Brownies (Box of 6)</div>
+                    <div class="font-body text-body-sm text-light-on-surface-variant">29 orders</div>
+                  </div>
+                </div>
+                <span class="font-label text-label-md text-light-primary tabular-nums shrink-0">Rs. 1,200</span>
+              </div>
+
+              <div class="flex items-center justify-between gap-3 p-2.5 rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="flex items-center gap-3 min-w-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMbYlrPhrBlxlSi5-J44D3PeDAAhhjksZSMea5brUJsDS-yuolqvYFxsLej3MAJ3hf4lE4oZ6GaOUDHyG6FVsPipiSsxnInvnMjKHZI1yOUhBqD9PZX1S2Jl0AjP2ZpDWhvvd4auWgdfnD8cMqGiI0bMf9rqxYILeUw82Ui7bljlkohhQ_Ue42VbV88Asr-OpwnBtkjMieE_1mhjS0SmA3-HrwA9-Q02uIcz_EIPxB9qBchbMguua894JdgPmKybnz" alt="Red Velvet Cake" class="w-12 h-12 rounded object-cover shrink-0" data-stitch-original-src="d68fd21ef8556851===../../images/bakery_red_velvet_cake.jpg">
+                  <div class="min-w-0">
+                    <div class="font-label text-label-lg text-light-on-surface truncate">Red Velvet Cake</div>
+                    <div class="font-body text-body-sm text-light-on-surface-variant">21 orders</div>
+                  </div>
+                </div>
+                <span class="font-label text-label-md text-light-primary tabular-nums shrink-0">Rs. 3,000</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Recent Orders Table + Recent Customer Activity -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <div class="lg:col-span-8 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm overflow-hidden flex flex-col">
+            <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-light-on-surface">Recent Orders</h2>
+              <a href="../orders/Orders.html" class="font-label text-label-md text-light-primary hover:underline">Manage All Orders</a>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Order ID</th>
+                    <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Customer</th>
+                    <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Bakery Item</th>
+                    <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Amount</th>
+                    <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Status</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr class="hover:bg-light-surface-container-low">
+                    <td class="px-4 py-3.5 font-mono text-mono-md text-light-primary">#BB1024</td>
+                    <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Ayesha Khan</td>
+                    <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">Chocolate Birthday Cake</td>
+                    <td class="px-4 py-3.5 font-label text-label-lg text-light-on-surface tabular-nums">Rs. 3,500</td>
+                    <td class="px-4 py-3.5"><span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Confirmed</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low">
+                    <td class="px-4 py-3.5 font-mono text-mono-md text-light-primary">#BB1023</td>
+                    <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Fatima Ali</td>
+                    <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">Brownie Box</td>
+                    <td class="px-4 py-3.5 font-label text-label-lg text-light-on-surface tabular-nums">Rs. 1,200</td>
+                    <td class="px-4 py-3.5"><span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-md">Preparing</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low">
+                    <td class="px-4 py-3.5 font-mono text-mono-md text-light-primary">#BB1022</td>
+                    <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Hira Ahmed</td>
+                    <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">Red Velvet Cupcakes</td>
+                    <td class="px-4 py-3.5 font-label text-label-lg text-light-on-surface tabular-nums">Rs. 1,800</td>
+                    <td class="px-4 py-3.5"><span class="px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">Ready</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low">
+                    <td class="px-4 py-3.5 font-mono text-mono-md text-light-primary">#BB1021</td>
+                    <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Sara Malik</td>
+                    <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">Chocolate Chip Cookies</td>
+                    <td class="px-4 py-3.5 font-label text-label-lg text-light-on-surface tabular-nums">Rs. 750</td>
+                    <td class="px-4 py-3.5"><span class="px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">Delivered</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Recent Customer Activity -->
+          <div class="lg:col-span-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-light-on-surface">Customer Activity</h2>
+              <a href="../whatsapp-inbox/WhatsAppInbox.html" class="font-label text-label-md text-light-tertiary hover:underline">Open Inbox</a>
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-start gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAERoLBK6UalYc5JuwQ7Gs0OPbNrw8CpX38yifAH6y3YnBU3C1vGrcbBS3AtsFWqx2ZBh0B3SscLtwI73CqJsz_CAqaa78q2NRHArpsoOnVcTR_XdifA7hnvosr6W0L9phcU7NiMOegEIHMv3voxtIbnTegA8BtMVE3OlKYzDW7_iQAZHl2M-wX-z2uQ0GpvA6H386MCHFvjjfOeY6-9tJfBW07DlPNsIbRadMrL6W_P3Ede4NBYFCq" alt="Ayesha Khan" class="w-9 h-9 rounded-full object-cover shrink-0" data-stitch-original-src="95afb778387019cb===../../images/avatar_ayesha.jpg">
+                <div class="min-w-0">
+                  <p class="font-body text-body-md text-light-on-surface"><span class="font-label text-label-lg">Ayesha Khan</span> asked about a 2 lb chocolate birthday cake on WhatsApp.</p>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">2 mins ago • Auto-reply sent</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4oTfzyKRk_b1U96CC5Fnw3jivyKY7jVXS0Zh62fsTzLJ2v12GYvs4gPCWRL2-mxIzs97dv5M-CM6MWrs3MJaRF9Z-XIUy32777Zvf2j0dJ5rBIuWsZGJMa1eGvLeJQHJGGP3RuUKlok6PzCUwJRIi9kvOcD8R3wNVboLkz_Az3uybJC9c_wPD9jBR3aLhcxFpoxR4soRr_LiSk4QWXnX1o_rWeFwg5XxOXurwK26LPEHJB4J36VCG" alt="Fatima Ali" class="w-9 h-9 rounded-full object-cover shrink-0" data-stitch-original-src="a92096546536f4fd===../../images/avatar_fatima.jpg">
+                <div class="min-w-0">
+                  <p class="font-body text-body-md text-light-on-surface"><span class="font-label text-label-lg">Fatima Ali</span> paid Rs. 1,200 via Easypaisa for #BB1023.</p>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">25 mins ago • Verified</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBS_yn0GnVCBAlGA2m9GO95S7yLsdHV727jPVoV_khU0dZCzu5bUx6xPN6MRQ3sSNodAUJDbRmyektpJCOijq8iN_svud14PTc6CIG3WfQeGmwd3pWoaHbiZe90mMGEJizNEpXa0duN1Z63p5tW9aXv3hz85s0rUZqgOyeJMSEQ2p2yqVdjXYdxT0NHWwD99ceXvUPfT_ugsPB1Bz6AMvsNUXbHeachAAPJ4ZD_eFXmrnogxppk" alt="Hira Ahmed" class="w-9 h-9 rounded-full object-cover shrink-0" data-stitch-original-src="2b5ef538b27f3683===../../images/avatar_hira.jpg">
+                <div class="min-w-0">
+                  <p class="font-body text-body-md text-light-on-surface text-balance"><span class="font-label text-label-lg">Hira Ahmed</span> requested &#34;Happy Birthday Zara&#34; on her Red Velvet Box.</p>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">1 hour ago • Preparing</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const notifBtn = document.getElementById('notifBtn');
+    const notifDropdown = document.getElementById('notifDropdown');
+    notifBtn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      notifDropdown.classList.toggle('hidden');
+    });
+    document.addEventListener('click', () => {
+      notifDropdown?.classList.add('hidden');
+    });
+  </script>
+
+
+</body></html>

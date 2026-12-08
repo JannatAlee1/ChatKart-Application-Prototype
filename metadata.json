@@ -1,0 +1,6 @@
+{
+  "name": "ChatKart — The Buttercream Bakery",
+  "description": "WhatsApp-first bakery orders, customer CRM, menu catalog, auto-replies, marketing offers, and sales analytics dashboard for The Buttercream Bakery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
